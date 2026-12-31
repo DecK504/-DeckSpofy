@@ -1,0 +1,61 @@
+/* ==========================================================================
+   DECKSPOFY DESIGN SYSTEM TOKENS
+   Palette strictly aligned with brand identity
+   ========================================================================== */
+
+:root {
+  /* Brand Blues */
+  --ds-navy: #07375B;
+  --ds-deep-blue: #145487;
+  --ds-mid-blue: #28699A;
+  --ds-light-blue: #5798C8;
+  --ds-sky-blue: #83B9E8;
+
+  /* Surfaces & Backgrounds */
+  --ds-bg-dark: #07111D;
+  --ds-bg-secondary: #0B1928;
+  --ds-bg-elevated: #0F2236;
+  --ds-bg-glass: rgba(11, 25, 40, 0.72);
+  --ds-bg-glass-strong: rgba(7, 17, 29, 0.88);
+  --ds-bg-card: rgba(15, 34, 54, 0.64);
+  --ds-bg-card-hover: rgba(20, 84, 135, 0.24);
+
+  /* Text */
+  --ds-text-primary: #FFFFFF;
+  --ds-text-secondary: #AABACB;
+  --ds-text-muted: #768A9F;
+
+  /* Borders & Glow */
+  --ds-border: rgba(131, 185, 232, 0.14);
+  --ds-border-strong: rgba(131, 185, 232, 0.28);
+  --ds-glow-soft: 0 8px 32px rgba(7, 55, 91, 0.45);
+  --ds-glow-accent: 0 0 28px rgba(87, 152, 200, 0.25);
+
+  /* Semantic Status Colors */
+  --ds-success: #22C55E;
+  --ds-success-bg: rgba(34, 197, 94, 0.14);
+  --ds-warning: #F59E0B;
+  --ds-warning-bg: rgba(245, 158, 11, 0.14);
+  --ds-danger: #EF4444;
+  --ds-danger-bg: rgba(239, 68, 68, 0.14);
+
+  /* Typography */
+  --ds-font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --ds-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --ds-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Layout Dimensions */
+  --ds-sidebar-width: 256px;
+  --ds-player-height: 86px;
+  --ds-mobile-nav-height: 64px;
+  --ds-topbar-height: 64px;
+
+  /* Radii & Motion */
+  --ds-radius-sm: 8px;
+  --ds-radius-md: 12px;
+  --ds-radius-lg: 18px;
+  --ds-radius-xl: 24px;
+  --ds-radius-full: 9999px;
+  --ds-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ds-duration: 0.22s;
+}
